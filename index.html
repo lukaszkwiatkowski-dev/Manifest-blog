@@ -1,12 +1,127 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manifest Blog</title>
     <link rel="stylesheet" href="./css/main.css">
 </head>
+
 <body>
-    
+    <header class="header">
+        <div class="container header__container">
+            <a class="header__logo" href="./index.html" aria-label="Manifest — strona główna">
+                MANIFEST
+            </a>
+
+            <div class="header__actions">
+                <span class="header__search-icon" aria-hidden="true"></span>
+
+                <span class="header__menu-icon" aria-hidden="true"></span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="slide" aria-labelledby="blog-title">
+            <div class="container">
+                <h1 class="slide__heading" id="blog-title">Blog</h1>
+                <article class="slide__article">
+                    <img class="slide__img" src="./assets/img/slide/slide-01.svg"
+                        alt="Widok nowoczesnego budynku z dołu na tle nieba">
+                    <div class="slide__info">
+                        <p class="slide__category">
+                            Technology, Interface Design
+                        </p>
+                        <h2 class="slide__article-title">
+                            Using UX Design to Build a Sustainable Future
+                        </h2>
+                        <p class="slide__date">
+                            <time datetime="2020-05-06">6 May, 2020</time>
+                        </p>
+                        <p class="slide__description">
+                            Transformation has to be driven by everybody,
+                            not just by climate groups, and we have a
+                            responsibility to use our influence to drive this.
+                        </p>
+                        <span class="slide__arrow" aria-hidden="true"></span>
+                    </div>
+                </article>
+                <div class="slide__pagination" aria-hidden="true">
+                    <span class="slide__page slide__page--active">1</span>.
+
+                    <span class="slide__page">2</span>
+                    <span class="slide__page">3</span>
+                </div>
+            </div>
+        </section>
+        <section class="blog" aria-label="Artykuły blogowe">
+            <div class="container">
+                <div class="blog__categories">
+                    <label class="blog__label" for="category">Categories:</label>
+                    <select class="blog__select" id="category" name="category">
+                        <option class="blog__option" value="interaction-design">
+                            Interaction Design
+                        </option>
+                    </select>
+                </div>
+                <div class="blog__grid">
+                    <article class="blog__post">
+                        <img src="./assets/img/blog-img/article-01.svg" alt="lampa biala na tle niebieskiej sciany" class="blog__img">
+                        <p class="blog__post-category">Interface Design</p>
+                        <p class="blog__date">
+                            <time datetime="2020-05-06">6 May, 2020</time>
+                        </p>
+                        <h2 class="blog__title">UX traffic light colours</h2>
+                        <p class="blog__text">UI has to make a huge visual difference between warning, an alert and a
+                            success.</p>
+                    </article>
+                    <article class="blog__post">
+                        <img src="./assets/img/blog-img/article-03.svg" alt="dach budynku spadzistego na tle niebieskim" class="blog__img">
+                        <p class="blog__post-category">Visual Design, Technology</p>
+                        <p class="blog__date">
+                            <time datetime="2020-05-06">6 May, 2020</time>
+                        </p>
+                        <h2 class="blog__title">Understanding users by going beyond personas, demographics, and affinity groups</h2>
+                        <p class="blog__text">Personas are great for ‘humanizing’ users. However, you shouldn’t rely on them to define what larger demographic or affinity groups—especially diverse ones—might want</p>
+                    </article>
+                    <article class="blog__post">
+                        <img src="./assets/img/blog-img/article-04.svg" alt="lampa biala ze zlotym srodkiem na scianie szarej" class="blog__img">
+                        <p class="blog__post-category">Interface Design</p>
+                        <p class="blog__date">
+                            <time datetime="2020-05-06">6 May, 2020</time>
+                        </p>
+                        <h2 class="blog__title">Mentorship Match — How a simple LinkedIn feature can boost diversity</h2>
+                        <p class="blog__text">LinkedIn is on a clear mission to make professionals more successful by connecting the global workforce and as we learned — diversity and success go hand in hand</p>
+                    </article>
+                    <article class="blog__post">
+                        <img src="./assets/img/blog-img/article-02.svg" alt="biala strzalka na tle niebieskim" class="blog__img">
+                        <p class="blog__post-category">Visual Design</p>
+                        <p class="blog__date">
+                            <time datetime="2020-05-06">6 May, 2020</time>
+                        </p>
+                        <h2 class="blog__title">Creativity vs. UX</h2>
+                        <p class="blog__text">Is it possible to create a delightful user experience without following best UX practices?</p>
+                    </article>
+                </div>
+                <span class="blog__button">Load More</span>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <h2 class="footer__title">Need a project?</h2>
+            <a href="tel:+12395550108" class="footer__phone">(239) 555-0108</a>
+            <a href="mailto:tanya.hill@example.com" class="footer__email">tanya.hill@example.com</a>
+            <div class="footer__services">
+                <a href="#" class="footer__service">Facebook</a>
+                <a href="#" class="footer__service">Instagram</a>
+                <a href="#" class="footer__service">Dribbble</a>
+                <a href="#" class="footer__service">Linkedin</a>
+            </div>
+            <p class="footer__copyright">&copy; Copyright Manifest Theme. All rights reserved</p>
+        </div>
+    </footer>
 </body>
+
 </html>
