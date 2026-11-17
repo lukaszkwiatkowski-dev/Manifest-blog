@@ -415,4 +415,30 @@ DESKTOP — min-width: 1024px
 		color: #000;
 		text-decoration: none;
 	}
+
+  .header__nav-link {
+    font-family: 'Lato', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #000;
+  }
+
+  .header__nav-link--active {
+    position: relative;
+  }
+  .header__nav-link--active::after {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 1px;
+    left: 50%;
+    background-color: #000;
+    bottom: -5px;
+    transform: translateX(-50%);
+    
+  }
+
 }
