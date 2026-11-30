@@ -388,13 +388,13 @@ DESKTOP — min-width: 1024px
 @media (width >= 1024px) {
 	.header__container {
 		padding-top: 96px;
-    justify-content: flex-start;
-    gap: 54px;
+		justify-content: flex-start;
+		gap: 54px;
 	}
 
 	.header__nav {
 		display: block;
-    margin-left: auto;
+		margin-left: auto;
 	}
 
 	.header__menu-icon {
@@ -416,29 +416,75 @@ DESKTOP — min-width: 1024px
 		text-decoration: none;
 	}
 
-  .header__nav-link {
-    font-family: 'Lato', sans-serif;
-    font-size: 13px;
-    font-weight: 400;
-    line-height: 15px;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: #000;
-  }
+	.header__nav-link {
+		font-family: 'Lato', sans-serif;
+		font-size: 13px;
+		font-weight: 400;
+		line-height: 15px;
+		letter-spacing: 0.3em;
+		text-transform: uppercase;
+		color: #000;
+	}
 
-  .header__nav-link--active {
-    position: relative;
-  }
-  .header__nav-link--active::after {
-    content: "";
-    position: absolute;
-    width: 35px;
-    height: 1px;
-    left: 50%;
-    background-color: #000;
-    bottom: -5px;
-    transform: translateX(-50%);
-    
-  }
+	.header__nav-link--active {
+		position: relative;
+	}
+	.header__nav-link--active::after {
+		content: '';
+		position: absolute;
+		width: 35px;
+		height: 1px;
+		left: 50%;
+		background-color: #000;
+		bottom: -5px;
+		transform: translateX(-50%);
+	}
 
+	/* ==============================
+   SLIDE — DESKTOP
+	============================== */
+
+	.slide {
+		margin-bottom: 114px;
+	}
+
+	.slide__heading {
+		font-size: 48px;
+		line-height: 64px;
+		margin-top: 123px;
+		margin-bottom: 96px;
+	}
+
+	.slide__article {
+		display: flex;
+		align-items: flex-end;
+		gap: 68px;
+	}
+
+	.slide__img {
+		width: 540px;
+		height: 470px;
+		object-fit: cover;
+	}
+
+	.slide__info {
+		width: 448px;
+	}
+
+	.slide__category {
+		margin-top: 0;
+	}
+
+	.slide__date {
+		margin-top: 24px;
+	}
+
+	.slide__description {
+		margin-top: 48px;
+	}
+
+	.slide__pagination {
+		margin-top: 94px;
+		margin-bottom: 0;
+	}
 }
