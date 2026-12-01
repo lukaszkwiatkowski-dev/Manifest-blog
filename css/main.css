@@ -320,7 +320,8 @@ body {
 	background-color: #f4f4f4;
 }
 
-.footer .container {
+.footer__container,
+.footer__contact {
 	display: flex;
 	flex-direction: column;
 }
@@ -486,5 +487,108 @@ DESKTOP — min-width: 1024px
 	.slide__pagination {
 		margin-top: 94px;
 		margin-bottom: 0;
+	}
+
+	/* =========================================
+   CATEGORIES — DESKTOP
+========================================= */
+
+	.blog__categories {
+		flex-direction: row;
+		align-items: flex-start;
+		gap: 39px;
+	}
+
+	.blog__select {
+		width: 407px;
+		margin-top: 0;
+		background-position: right 16px;
+	}
+
+	.blog__grid {
+		margin-top: 48px;
+	}
+
+	/* =========================================
+   BLOG CARDS — DESKTOP
+========================================= */
+
+	.blog__grid {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 126px 40px;
+		margin-top: 48px;
+	}
+
+	.blog__img {
+		display: block;
+		height: 250px;
+		object-fit: cover;
+	}
+
+	.blog__meta {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		margin-top: 24px;
+	}
+
+	.blog__post-category,
+	.blog__date {
+		margin-top: 0;
+	}
+
+	.blog__text {
+		margin-top: 69px;
+	}
+
+	.blog__text--second,
+	.blog__text--third {
+		margin-top: 32px;
+	}
+
+	.blog__text--fourth {
+		margin-top: 63px;
+	}
+
+	.blog__button {
+		margin-top: 95px;
+	}
+
+	/* =========================================
+   FOOTER — DESKTOP
+========================================= */
+
+	.footer {
+		margin-top: 128px;
+		padding: 137px 0 136px;
+	}
+
+	.footer__container {
+		flex-direction: row;
+		justify-content: space-between;
+		align-items: flex-start;
+	}
+
+	.footer__title {
+		font-size: 48px;
+		line-height: 64px;
+	}
+
+	.footer__phone {
+		margin-top: 34px;
+	}
+
+	.footer__email {
+		margin-top: 17px;
+	}
+
+	.footer__socials {
+		margin-top: 0;
+		gap: 26px;
+	}
+
+	.footer__copyright {
+		margin-top: 0;
+		align-self: flex-end;
 	}
 }
