@@ -53,4 +53,8 @@ Local Lighthouse test results:
 
 ## Design Credits
 
-Original design: [WP Manifest – Figma Community](https://www.figma.com/community/file/930868383722561552/wp-manifest)
+- Original design: [WP Manifest](https://www.figma.com/community/file/930868383722561552/wp-manifest)
+- Designer: [VitaThemes](https://www.figma.com/@vitathemes)
+- Design license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The original design was adapted into a responsive HTML and CSS website.
