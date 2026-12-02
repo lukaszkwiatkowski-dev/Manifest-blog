@@ -5,37 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manifest Blog</title>
+    <meta name="description" content="Manifest Blog explores UX design, visual design, technology and sustainable innovation through articles and creative insights.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Red+Hat+Display:wght@400&amp;display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./css/main.css">
 </head>
 
 <body>
-    <header class="header">
+    <header class="header" id="top">
         <div class="container header__container">
-            <a class="header__logo" href="./index.html" aria-label="Manifest — strona główna">
-                <img src="./assets/icon/header/Logo.svg" alt="">
+            <a class="header__logo" href="#top" aria-label="Manifest — Back to top">
+                <img src="./assets/icons/header/logo.svg" alt="">
             </a>
-            <nav class="header__nav" aria-label="Nawigacja główna">
+            <nav class="header__nav" aria-label="Main navigation">
                 <ul class="header__nav-list">
                     <li class="header__nav-item">
-                        <a class="header__nav-link" href="#">Home</a>
+                        <a class="header__nav-link" href="#top">Home</a>
                     </li>
                     <li class="header__nav-item">
-                        <a class="header__nav-link" href="#">About</a>
+                        <span class="header__nav-link">About</span>
                     </li>
                     <li class="header__nav-item">
-                        <a class="header__nav-link" href="#">Works</a>
+                        <span class="header__nav-link">Works</span>
                     </li>
                     <li class="header__nav-item">
-                        <a class="header__nav-link header__nav-link--active" href="./index.html"
+                        <a class="header__nav-link header__nav-link--active" href="#blog-title"
                             aria-current="page">Blog</a>
                     </li>
                     <li class="header__nav-item">
-                        <a class="header__nav-link" href="#">Contact</a>
+                        <a class="header__nav-link" href="#contact">Contact</a>
                     </li>
                 </ul>
             </nav>
@@ -51,8 +52,8 @@
                 <h1 class="slide__heading" id="blog-title">Blog</h1>
 
                 <article class="slide__article">
-                    <img class="slide__img" src="./assets/img/slide/slide-01.svg"
-                        alt="Widok nowoczesnego budynku z dołu na tle nieba">
+                    <img class="slide__img" src="./assets/images/slide/slide-01.webp"
+                        alt="Low-angle view of a modern building against the sky">
 
                     <div class="slide__info">
                         <p class="slide__category">
@@ -83,7 +84,7 @@
                 </article>
             </div>
         </section>
-        <section class="blog" aria-label="Artykuły blogowe">
+        <section class="blog" aria-label="Blog articles">
             <div class="container">
                 <div class="blog__categories">
                     <label class="blog__label" for="category">Categories:</label>
@@ -95,12 +96,12 @@
                 </div>
                 <div class="blog__grid">
                     <article class="blog__post">
-                        <img src="./assets/img/blog-img/article-01.svg" alt="White lamp against a blue wall"
+                        <img src="./assets/images/blog/article-01.webp" alt="White lamp against a blue wall"
                             class="blog__img">
                         <div class="blog__meta">
                             <p class="blog__post-category">Interface Design</p>
                             <p class="blog__date">
-                                <time datetime="2020-05-06">8 June, 2020</time>
+                                <time datetime="2020-06-08">8 June, 2020</time>
                             </p>
                         </div>
                         <h2 class="blog__title">UX traffic light colours</h2>
@@ -108,12 +109,12 @@
                             success.</p>
                     </article>
                     <article class="blog__post">
-                        <img src="./assets/img/blog-img/article-03.svg"
-                            alt="a sloping building against a blue background" class="blog__img">
+                        <img src="./assets/images/blog/article-03.webp"
+                            alt="A sloping building against a blue background" class="blog__img">
                         <div class="blog__meta">
                             <p class="blog__post-category">Visual Design, Technology</p>
                             <p class="blog__date">
-                                <time datetime="2020-05-06">8 June, 2020</time>
+                                <time datetime="2020-06-08">8 June, 2020</time>
                             </p>
                         </div>
                         <h2 class="blog__title">Understanding users by going beyond personas, demographics, and affinity
@@ -124,12 +125,12 @@
                         </p>
                     </article>
                     <article class="blog__post">
-                        <img src="./assets/img/blog-img/article-04.svg"
+                        <img src="./assets/images/blog/article-04.webp"
                             alt="A white lamp with a gold center on a gray wall" class="blog__img">
                         <div class="blog__meta">
                             <p class="blog__post-category">Interface Design</p>
                             <p class="blog__date">
-                                <time datetime="2020-05-06">8 June, 2020</time>
+                                <time datetime="2020-06-08">8 June, 2020</time>
                             </p>
                         </div>
                         <h2 class="blog__title">Mentorship Match — How a simple LinkedIn feature can boost diversity
@@ -139,13 +140,13 @@
                             connecting the global workforce and as we learned — diversity and success go hand in hand
                         </p>
                     </article>
-                    <article class="blog__post ">
-                        <img src="./assets/img/blog-img/article-02.svg" alt="a white arrow on a blue background"
+                    <article class="blog__post">
+                        <img src="./assets/images/blog/article-02.webp" alt="A white arrow on a blue background"
                             class="blog__img">
                         <div class="blog__meta">
                             <p class="blog__post-category">Visual Design</p>
                             <p class="blog__date">
-                                <time datetime="2020-05-06">8 June, 2020</time>
+                                <time datetime="2020-06-08">8 June, 2020</time>
                             </p>
                         </div>
                         <h2 class="blog__title">Creativity vs. UX</h2>
@@ -158,7 +159,7 @@
             </div>
         </section>
     </main>
-    <footer class="footer">
+    <footer class="footer" id="contact">
         <div class="container footer__container">
             <div class="footer__contact">
                 <h2 class="footer__title">Need a project?</h2>
@@ -170,10 +171,10 @@
                 </a>
             </div>
             <div class="footer__socials">
-                <a href="#" class="footer__social-link">Facebook</a>
-                <a href="#" class="footer__social-link">Instagram</a>
-                <a href="#" class="footer__social-link">Dribbble</a>
-                <a href="#" class="footer__social-link">Linkedin</a>
+                <span class="footer__social-link">Facebook</span>
+                <span class="footer__social-link">Instagram</span>
+                <span class="footer__social-link">Dribbble</span>
+                <span class="footer__social-link">LinkedIn</span>
             </div>
             <p class="footer__copyright">
                 &copy; Copyright Manifest Theme. All rights reserved
