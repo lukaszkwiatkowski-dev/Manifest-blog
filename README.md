@@ -8,7 +8,7 @@ The project was built using HTML and CSS without JavaScript.
 
 ## Live Demo
 
-Coming soon.
+[View live website](https://lukaszkwiatkowski-dev.github.io/Manifest-blog/)
 
 ## Preview
 
