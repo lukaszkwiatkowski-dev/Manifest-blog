@@ -56,5 +56,6 @@ Local Lighthouse test results:
 - Original design: [WP Manifest](https://www.figma.com/community/file/930868383722561552/wp-manifest)
 - Designer: [VitaThemes](https://www.figma.com/@vitathemes)
 - Design license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Front-end implementation: Łukasz Kwiatkowski
 
 The original design was adapted into a responsive HTML and CSS website.
